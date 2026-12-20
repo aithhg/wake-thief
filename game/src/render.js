@@ -926,10 +926,10 @@ function drawCover(ctx, view) {
   // Title block over the live chase view: aircraft, rings, terrain and lit
   // instruments stay visible under the words.
   outlinedText(ctx, 'WAKE THIEF', VIEW_W / 2, 66, 96, GOLD);
-  panel(ctx, 248, 108, 784, 102, 18, 'rgba(8,10,38,0.84)', withAlpha(GOLD, 0.7));
-  text(ctx, 'Every ring you thread steals a gust', VIEW_W / 2, 134, 33, PAPER, 'center', 900);
-  text(ctx, 'from the storm chasing you.', VIEW_W / 2, 166, 33, PAPER, 'center', 900);
-  text(ctx, 'Spend gusts to dash. Hoard them, and the storm eats your tail.', VIEW_W / 2, 196, 24, TEAL, 'center', 900);
+  panel(ctx, 225, 104, 830, 128, 18, 'rgba(8,10,38,0.88)', withAlpha(GOLD, 0.7));
+  text(ctx, 'Every ring steals a gust', VIEW_W / 2, 136, 44, PAPER, 'center', 900);
+  text(ctx, 'from the storm chasing you.', VIEW_W / 2, 180, 44, PAPER, 'center', 900);
+  text(ctx, 'Spend gusts to dash — or be eaten.', VIEW_W / 2, 214, 29, TEAL, 'center', 900);
 
   // Scale strip: big enough to read at thumbnail size, clear of the aircraft.
   panel(ctx, 140, 458, 1000, 84, 18, 'rgba(8,10,38,0.88)', withAlpha(TEAL, 0.75));
